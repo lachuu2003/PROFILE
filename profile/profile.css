@@ -1,7 +1,8 @@
 /* Card container - relative positioning */
 #card-container {
   position: relative;
-  width: 350px;
+  width: 90%;
+  max-width: 350px;
   margin: 50px auto;
   padding: 20px;
   border: 2px solid #ccc;
@@ -9,6 +10,7 @@
   background: linear-gradient(135deg, #e0f7fa, #80deea);
   box-shadow: 0 4px 10px rgba(0,0,0,0.2);
   font-family: Arial, sans-serif;
+  text-align: center;
 }
 
 /* Badge - absolute positioning at top-right */
@@ -27,26 +29,26 @@
 /* Profile Image Container */
 #profile-image-container {
   position: relative; /* relative container for decorative icon */
-  width: 120px;
+  width: 50%;
   margin: 0 auto;
 }
 
 /* Profile Image */
 #profile-image {
   display: block;
-  width: 120px;
-  height: 120px;
+  width: 100%;
+  height: auto;
   border-radius: 50%;
   border: 3px solid #fff;
 }
 
 /* Decorative Icon - absolute position at bottom-left of profile image */
-#s {
+#decorative-icon {
   position: absolute;
   bottom: -10px;
   left: -10px;
-  width: 40px;
-  height: 40px;
+  width: 30%;
+  height: auto;
 }
 
 /* User Info */
@@ -68,26 +70,23 @@
 /* Media Query: Screens smaller than 600px */
 @media screen and (max-width: 600px) {
   #card-container {
-    width: 90%;
+    width: 95%;
     padding: 15px;
   }
 
-  #profile-image {
-  width: 100px;      /* or 50px */
-  height: 100px;     /* same as width */
-  border-radius: 50%; /* makes it circular */
-  object-fit: cover;  /* keeps aspect ratio and crops excess */
-}
-
+  #profile-image-container {
+    width: 70%;
+  }
 
   #badge {
     padding: 4px 8px;
     font-size: 0.8em;
+    top: 5px;
+    right: 5px;
   }
 
-  #s {
-    width: 30px;
-    height: 30px;
+  #decorative-icon {
+    width: 25%;
     bottom: -5px;
     left: -5px;
   }
